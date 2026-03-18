@@ -1,0 +1,7 @@
+logs/*
+!logs/.gitkeep
+completed_tasks.txt
+tasks_backup/
+__pycache__/
+*.pyc
+.DS_Store
